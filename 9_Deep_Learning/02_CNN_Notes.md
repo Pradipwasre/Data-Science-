@@ -106,25 +106,93 @@ Flatten turns the 2D maps into one long list. Dense layers (a normal ANN) then m
 
 ---
 
-## 4. Small Code Example (Keras)
+## 4. Mini PyTorch Code
+
+The same **5-step PyTorch recipe** as the ANN. Only the model layers change:
+
+```
+1. Data       → images as tensors of shape (batch, channels, height, width)
+2. Model      → Conv2d / MaxPool2d layers + Flatten + Linear layers
+3. Loss + Optimizer
+4. Train loop → forward → loss → zero_grad → backward → step
+5. Predict    → argmax gives the predicted class
+```
+
+**Example:** classify 28×28 grayscale images into 10 classes (like digits 0–9).
 
 ```python
-from tensorflow import keras
-from tensorflow.keras import layers
+import torch
+from torch import nn
 
-model = keras.Sequential([
-    layers.Conv2D(32, (3,3), activation="relu", input_shape=(28,28,1)),
-    layers.MaxPooling2D((2,2)),
-    layers.Conv2D(64, (3,3), activation="relu"),
-    layers.MaxPooling2D((2,2)),
-    layers.Flatten(),
-    layers.Dense(64, activation="relu"),
-    layers.Dropout(0.3),
-    layers.Dense(10, activation="softmax")   # 10 classes (digits 0-9)
-])
+torch.manual_seed(42)
 
-model.compile(optimizer="adam", loss="sparse_categorical_crossentropy", metrics=["accuracy"])
+# 1. Data: 64 fake grayscale images, 28x28, 10 classes (like digits 0-9)
+X = torch.rand(64, 1, 28, 28)        # (batch, channels, height, width)
+y = torch.randint(0, 10, (64,))      # class labels
+
+# 2. Model: [Conv -> ReLU -> Pool] x2 -> Flatten -> Dense
+class CNN(nn.Module):
+    def __init__(self):
+        super().__init__()
+        self.features = nn.Sequential(
+            nn.Conv2d(1, 32, kernel_size=3),   # 28x28 -> 26x26
+            nn.ReLU(),
+            nn.MaxPool2d(2),                   # 26x26 -> 13x13
+            nn.Conv2d(32, 64, kernel_size=3),  # 13x13 -> 11x11
+            nn.ReLU(),
+            nn.MaxPool2d(2)                    # 11x11 -> 5x5
+        )
+        self.classifier = nn.Sequential(
+            nn.Flatten(),                      # 64*5*5 = 1600 numbers
+            nn.Linear(64 * 5 * 5, 64),
+            nn.ReLU(),
+            nn.Dropout(0.3),
+            nn.Linear(64, 10)                  # 10 class scores
+        )
+
+    def forward(self, x):
+        return self.classifier(self.features(x))
+
+model = CNN()
+
+# 3. Loss and optimizer
+loss_fn = nn.CrossEntropyLoss()      # softmax + cross-entropy in one
+optimizer = torch.optim.Adam(model.parameters(), lr=0.001)
+
+# 4. Training loop
+for epoch in range(20):
+    y_pred = model(X)
+    loss = loss_fn(y_pred, y)
+    optimizer.zero_grad()
+    loss.backward()
+    optimizer.step()
+
+# 5. Predict the class of the first image
+model.eval()
+with torch.inference_mode():
+    predicted_class = model(X[:1]).argmax(dim=1)
+
+print(f"Output shape: {tuple(model(X).shape)} | Loss: {loss.item():.3f} | Predicted class: {predicted_class.item()}")
 ```
+
+**Output:**
+```
+Output shape: (64, 10) | Loss: 2.237 | Predicted class: 4
+```
+(The data is random, so the loss stays high. With real images like MNIST, it drops quickly.)
+
+**How the code maps to the CNN structure:**
+
+| CNN idea | PyTorch code |
+|---|---|
+| Convolution layer (filters) | `nn.Conv2d(in_channels, out_channels, kernel_size)` |
+| Activation | `nn.ReLU()` |
+| Max pooling | `nn.MaxPool2d(2)` |
+| Flatten | `nn.Flatten()` |
+| Dense / fully connected | `nn.Linear(in, out)` |
+| Softmax + multi-class loss | `nn.CrossEntropyLoss()` |
+
+> ⚠️ PyTorch wants images as **(channels, height, width)**, with channels **first**. TensorFlow uses channels last.
 
 ---
 
@@ -154,31 +222,41 @@ model.compile(optimizer="adam", loss="sparse_categorical_crossentropy", metrics=
 ## 7. Interview Questions (with simple answers)
 
 **Q1. What is a CNN?**
-A neural network designed for images. It uses filters to find patterns like edges and shapes, then classifies the image.
+A CNN is a neural network built for images and other grid-like data. Instead of looking at all pixels at once, it slides small filters over the image to find simple patterns like edges first, then bigger patterns like shapes, and finally whole objects. The last dense layers use these patterns to classify the image.
+- **Example:** a CNN looks at an X-ray and predicts "pneumonia" or "normal".
 
 **Q2. Why use a CNN instead of an ANN for images?**
-A CNN needs far fewer weights (filters are shared) and keeps the position relationship between pixels. An ANN would be huge and lose that information.
+An ANN connects every pixel to every neuron, so even a small image needs millions of weights, and it ignores which pixels are next to each other. A CNN reuses the same small filter across the whole image, so it needs far fewer weights and keeps the spatial information. This makes it faster, smaller and more accurate on images.
+- **Example:** a 224×224×3 image has about 150,000 inputs. A 3×3 filter on 3 channels has only 27 weights + 1 bias, reused everywhere.
 
 **Q3. What is a filter (kernel)?**
-A small matrix (like 3×3) that slides over the image to detect one kind of pattern. Its values are learned during training.
+A filter is a small grid of numbers (like 3×3) that slides across the image. At each position it multiplies its numbers with the pixels below and adds them up. Each filter learns to detect one kind of pattern, and its values are learned during training.
+- **Example:** one filter may learn to find vertical edges, another horizontal edges. In PyTorch, `nn.Conv2d(1, 32, 3)` creates 32 such 3×3 filters.
 
 **Q4. What is a feature map?**
-The output you get after a filter slides over the image. It shows where that pattern appears.
+A feature map is the output you get after one filter has slid over the whole image. It shows where in the image that filter's pattern appears: high values mean a strong match. One convolution layer with many filters creates many feature maps.
+- **Example:** a "vertical edge" filter on a photo of a door gives a feature map that lights up along the door's sides.
 
 **Q5. What are stride and padding?**
-Stride = how far the filter moves each step. Padding = adding zeros around the image to control output size and protect edge pixels.
+Stride is how many pixels the filter jumps each step: a bigger stride gives a smaller output. Padding adds a border of zeros around the image so the edge pixels are covered properly and the output size can stay the same.
+- **Example:** `nn.Conv2d(3, 16, kernel_size=3, stride=1, padding=1)` keeps a 32×32 image at 32×32.
 
 **Q6. What is pooling and why is it used?**
-It shrinks the feature map (e.g. max pooling keeps the largest value). It reduces computation and makes the model less sensitive to small shifts in the image.
+Pooling shrinks the feature maps while keeping the most important information. Max pooling takes the biggest value from each small window. This reduces computation, helps prevent overfitting, and makes the model care less about the exact position of a pattern.
+- **Example:** `nn.MaxPool2d(2)` turns a 26×26 feature map into 13×13.
 
 **Q7. Calculate the output size: 32×32 input, 5×5 filter, padding 0, stride 1.**
-(32 − 5 + 0) / 1 + 1 = **28×28**.
+Use the formula `(N − F + 2P) / S + 1`, where N is input size, F is filter size, P is padding and S is stride. Put in the values: (32 − 5 + 0) / 1 + 1 = 28. So the output is **28×28**.
+- **Example:** with padding 2 instead: (32 − 5 + 4) / 1 + 1 = 32, so the size stays 32×32.
 
 **Q8. What does the Flatten layer do?**
-It converts the 2D feature maps into a 1D list so they can go into Dense layers.
+Convolution and pooling layers give 3D outputs (channels × height × width), but dense layers need a simple 1D list of numbers. Flatten just lines up all the values into one long list without changing them. It is the bridge between the "feature finding" part and the "decision" part.
+- **Example:** an output of shape 64×5×5 becomes a list of 1,600 numbers with `nn.Flatten()`.
 
 **Q9. What is transfer learning?**
-Using a model already trained on a big dataset (like ImageNet) and fine-tuning it for your task. Good when you have little data.
+Transfer learning means taking a model already trained on a huge dataset (like ImageNet with millions of images) and reusing it for your own task. Usually you keep the early layers, which already know edges and shapes, and only re-train the last layer. This saves time and works well even with little data.
+- **Example:** load `torchvision.models.resnet18(weights="DEFAULT")`, replace its last layer with `nn.Linear(512, 2)`, and train it to tell cats from dogs.
 
 **Q10. What is a skip connection in ResNet?**
-A shortcut that adds a layer's input directly to its output. It helps gradients flow back, so very deep networks can train without the vanishing gradient problem.
+A skip connection is a shortcut that adds a block's input directly to its output: `output = layer(x) + x`. This gives gradients an easy path backward, so very deep networks (50 or 100+ layers) can still train without the vanishing gradient problem. It also lets a block learn "only the change" it needs to add.
+- **Example:** ResNet-50 has 50 layers and trains well because of skip connections. Without them, a plain network that deep often performs worse than a shallow one.
