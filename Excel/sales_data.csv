@@ -1,0 +1,301 @@
+Order_ID,Order_Date,Month,Region,City,Salesperson,Category,Product,Quantity,Unit_Price,Sales,Profit
+1159,2025-01-01,Jan,North,Delhi,Amit,Furniture,Bookshelf,4,4500,18000,3094
+1274,2025-01-01,Jan,East,Kolkata,Riya,Furniture,Office Chair,4,6500,26000,3328
+1161,2025-01-02,Jan,East,Patna,Sourav,Stationery,Pen Box,22,200,4400,569
+1198,2025-01-03,Jan,South,Bengaluru,Divya,Electronics,Smartwatch,5,8000,40000,10702
+1132,2025-01-06,Jan,East,Patna,Riya,Electronics,Smartwatch,3,8000,24000,2331
+1240,2025-01-06,Jan,North,Delhi,Amit,Furniture,Study Desk,3,9000,27000,6493
+1035,2025-01-08,Jan,North,Delhi,Neha,Electronics,Laptop,1,55000,55000,7447
+1163,2025-01-08,Jan,South,Chennai,Divya,Electronics,Laptop,2,55000,110000,29885
+1166,2025-01-13,Jan,West,Pune,Rohan,Electronics,Laptop,1,55000,55000,4549
+1026,2025-01-14,Jan,East,Kolkata,Riya,Stationery,Pen Box,10,200,2000,317
+1257,2025-01-15,Jan,North,Delhi,Neha,Stationery,Pen Box,20,200,4000,1154
+1110,2025-01-17,Jan,East,Patna,Riya,Furniture,Study Desk,2,9000,18000,1871
+1133,2025-01-17,Jan,West,Mumbai,Rohan,Furniture,Office Chair,4,6500,26000,5878
+1121,2025-01-18,Jan,West,Mumbai,Rohan,Furniture,Office Chair,1,6500,6500,899
+1179,2025-01-18,Jan,North,Jaipur,Neha,Electronics,Laptop,1,55000,55000,13983
+1154,2025-01-19,Jan,South,Chennai,Divya,Electronics,Smartwatch,3,8000,24000,5509
+1098,2025-01-20,Jan,East,Kolkata,Riya,Stationery,Planner,18,600,10800,2524
+1049,2025-01-21,Jan,South,Bengaluru,Karthik,Furniture,Bookshelf,3,4500,13500,2286
+1149,2025-01-21,Jan,North,Delhi,Amit,Stationery,Pen Box,29,200,5800,1383
+1247,2025-01-22,Jan,East,Kolkata,Sourav,Furniture,Bookshelf,4,4500,18000,2814
+1131,2025-01-23,Jan,South,Bengaluru,Karthik,Stationery,Planner,25,600,15000,4216
+1141,2025-01-23,Jan,West,Mumbai,Rohan,Stationery,Planner,17,600,10200,1010
+1158,2025-01-25,Jan,East,Patna,Riya,Stationery,Planner,26,600,15600,4322
+1261,2025-01-25,Jan,East,Patna,Sourav,Electronics,Laptop,3,55000,165000,40605
+1085,2025-01-26,Jan,West,Mumbai,Rohan,Stationery,Pen Box,20,200,4000,363
+1289,2025-01-27,Jan,East,Patna,Riya,Electronics,Headphones,4,2500,10000,2655
+1019,2025-01-28,Jan,West,Mumbai,Sneha,Furniture,Study Desk,1,9000,9000,1673
+1278,2025-01-29,Jan,East,Patna,Riya,Stationery,Pen Box,7,200,1400,117
+1002,2025-01-30,Jan,South,Chennai,Karthik,Furniture,Study Desk,1,9000,9000,1197
+1115,2025-02-01,Feb,East,Kolkata,Sourav,Stationery,Pen Box,16,200,3200,448
+1041,2025-02-02,Feb,West,Mumbai,Rohan,Stationery,Pen Box,19,200,3800,729
+1258,2025-02-02,Feb,West,Pune,Rohan,Furniture,Study Desk,5,9000,45000,5909
+1052,2025-02-04,Feb,East,Kolkata,Riya,Electronics,Headphones,5,2500,12500,2149
+1209,2025-02-05,Feb,South,Bengaluru,Karthik,Electronics,Headphones,4,2500,10000,1830
+1051,2025-02-07,Feb,East,Kolkata,Sourav,Furniture,Office Chair,5,6500,32500,8722
+1109,2025-02-10,Feb,South,Bengaluru,Karthik,Electronics,Smartwatch,5,8000,40000,9768
+1111,2025-02-10,Feb,East,Kolkata,Riya,Furniture,Office Chair,5,6500,32500,9495
+1150,2025-02-10,Feb,North,Jaipur,Amit,Electronics,Laptop,5,55000,275000,66291
+1033,2025-02-13,Feb,South,Chennai,Karthik,Electronics,Laptop,5,55000,275000,76744
+1122,2025-02-13,Feb,South,Chennai,Divya,Furniture,Bookshelf,4,4500,18000,2126
+1239,2025-02-13,Feb,East,Patna,Riya,Stationery,Pen Box,6,200,1200,285
+1248,2025-02-13,Feb,West,Mumbai,Rohan,Stationery,Notebook Pack,14,350,4900,1046
+1188,2025-02-14,Feb,West,Pune,Sneha,Electronics,Headphones,3,2500,7500,1306
+1298,2025-02-14,Feb,East,Patna,Sourav,Stationery,Pen Box,11,200,2200,442
+1237,2025-02-15,Feb,South,Chennai,Karthik,Furniture,Office Chair,3,6500,19500,4646
+1259,2025-02-15,Feb,West,Pune,Sneha,Electronics,Headphones,2,2500,5000,1491
+1077,2025-02-16,Feb,South,Bengaluru,Divya,Electronics,Smartwatch,5,8000,40000,5660
+1070,2025-02-17,Feb,North,Jaipur,Neha,Electronics,Headphones,2,2500,5000,1202
+1045,2025-02-18,Feb,West,Mumbai,Rohan,Stationery,Notebook Pack,10,350,3500,824
+1222,2025-02-18,Feb,West,Mumbai,Rohan,Electronics,Laptop,4,55000,220000,47863
+1200,2025-02-20,Feb,West,Pune,Sneha,Stationery,Planner,25,600,15000,1716
+1215,2025-02-21,Feb,South,Chennai,Karthik,Furniture,Study Desk,2,9000,18000,2266
+1068,2025-02-23,Feb,West,Mumbai,Rohan,Stationery,Notebook Pack,25,350,8750,1723
+1096,2025-02-25,Feb,South,Chennai,Karthik,Stationery,Planner,8,600,4800,1378
+1151,2025-02-26,Feb,South,Chennai,Divya,Furniture,Office Chair,2,6500,13000,1227
+1078,2025-02-27,Feb,East,Kolkata,Riya,Furniture,Study Desk,1,9000,9000,1035
+1099,2025-02-27,Feb,North,Delhi,Neha,Stationery,Planner,11,600,6600,1091
+1176,2025-02-27,Feb,North,Delhi,Neha,Electronics,Smartwatch,1,8000,8000,694
+1039,2025-03-03,Mar,North,Jaipur,Neha,Electronics,Smartwatch,1,8000,8000,1077
+1088,2025-03-03,Mar,South,Chennai,Karthik,Electronics,Smartwatch,4,8000,32000,6435
+1044,2025-03-04,Mar,South,Bengaluru,Karthik,Furniture,Office Chair,4,6500,26000,3336
+1124,2025-03-04,Mar,East,Patna,Riya,Stationery,Pen Box,16,200,3200,435
+1263,2025-03-05,Mar,East,Patna,Riya,Electronics,Headphones,2,2500,5000,1288
+1286,2025-03-05,Mar,West,Mumbai,Sneha,Electronics,Laptop,1,55000,55000,9308
+1148,2025-03-07,Mar,East,Patna,Riya,Electronics,Headphones,5,2500,12500,2403
+1014,2025-03-08,Mar,South,Bengaluru,Divya,Furniture,Office Chair,2,6500,13000,2325
+1123,2025-03-10,Mar,West,Mumbai,Rohan,Stationery,Planner,29,600,17400,3935
+1177,2025-03-12,Mar,North,Delhi,Amit,Electronics,Smartwatch,3,8000,24000,2972
+1287,2025-03-12,Mar,South,Chennai,Karthik,Stationery,Planner,19,600,11400,2784
+1214,2025-03-13,Mar,East,Kolkata,Sourav,Electronics,Laptop,3,55000,165000,22276
+1232,2025-03-13,Mar,East,Patna,Riya,Electronics,Headphones,1,2500,2500,375
+1005,2025-03-15,Mar,North,Jaipur,Amit,Electronics,Smartwatch,5,8000,40000,8822
+1107,2025-03-16,Mar,West,Pune,Rohan,Electronics,Smartwatch,2,8000,16000,2742
+1134,2025-03-21,Mar,North,Delhi,Neha,Stationery,Pen Box,18,200,3600,1071
+1193,2025-03-21,Mar,South,Bengaluru,Divya,Electronics,Laptop,3,55000,165000,47895
+1219,2025-03-26,Mar,North,Delhi,Neha,Furniture,Bookshelf,5,4500,22500,4263
+1241,2025-03-26,Mar,West,Pune,Sneha,Furniture,Bookshelf,4,4500,18000,3300
+1288,2025-03-26,Mar,North,Jaipur,Neha,Stationery,Planner,21,600,12600,1108
+1242,2025-03-27,Mar,South,Chennai,Divya,Stationery,Notebook Pack,25,350,8750,2244
+1140,2025-03-29,Mar,North,Delhi,Neha,Furniture,Office Chair,3,6500,19500,2103
+1090,2025-03-31,Mar,East,Kolkata,Riya,Electronics,Headphones,3,2500,7500,1935
+1231,2025-03-31,Mar,North,Delhi,Amit,Furniture,Office Chair,1,6500,6500,1047
+1032,2025-04-02,Apr,West,Mumbai,Rohan,Stationery,Pen Box,19,200,3800,640
+1202,2025-04-04,Apr,East,Kolkata,Riya,Furniture,Office Chair,1,6500,6500,879
+1283,2025-04-04,Apr,South,Chennai,Divya,Furniture,Bookshelf,1,4500,4500,379
+1144,2025-04-09,Apr,North,Delhi,Neha,Electronics,Headphones,5,2500,12500,2253
+1102,2025-04-10,Apr,West,Mumbai,Rohan,Furniture,Office Chair,4,6500,26000,7372
+1105,2025-04-10,Apr,South,Bengaluru,Karthik,Furniture,Study Desk,1,9000,9000,2605
+1081,2025-04-11,Apr,North,Jaipur,Neha,Furniture,Office Chair,4,6500,26000,4312
+1113,2025-04-11,Apr,East,Patna,Sourav,Furniture,Study Desk,4,9000,36000,3120
+1104,2025-04-12,Apr,North,Jaipur,Amit,Electronics,Headphones,2,2500,5000,743
+1262,2025-04-12,Apr,East,Patna,Sourav,Furniture,Study Desk,3,9000,27000,3687
+1054,2025-04-14,Apr,East,Patna,Sourav,Furniture,Study Desk,5,9000,45000,10254
+1091,2025-04-14,Apr,North,Jaipur,Neha,Furniture,Bookshelf,5,4500,22500,2840
+1137,2025-04-15,Apr,North,Jaipur,Amit,Furniture,Office Chair,1,6500,6500,1101
+1255,2025-04-15,Apr,West,Pune,Sneha,Furniture,Study Desk,1,9000,9000,2594
+1071,2025-04-16,Apr,South,Bengaluru,Divya,Furniture,Office Chair,4,6500,26000,7288
+1112,2025-04-17,Apr,West,Mumbai,Sneha,Furniture,Office Chair,1,6500,6500,1529
+1224,2025-04-18,Apr,East,Patna,Riya,Furniture,Study Desk,5,9000,45000,4122
+1236,2025-04-19,Apr,South,Chennai,Divya,Electronics,Laptop,1,55000,55000,16338
+1143,2025-04-22,Apr,North,Jaipur,Amit,Furniture,Study Desk,1,9000,9000,1016
+1203,2025-04-22,Apr,South,Chennai,Divya,Electronics,Smartwatch,4,8000,32000,6369
+1260,2025-04-24,Apr,South,Chennai,Divya,Furniture,Office Chair,5,6500,32500,9068
+1267,2025-04-24,Apr,North,Delhi,Neha,Stationery,Notebook Pack,19,350,6650,1806
+1300,2025-04-24,Apr,South,Bengaluru,Divya,Electronics,Headphones,2,2500,5000,1348
+1027,2025-04-25,Apr,East,Kolkata,Sourav,Electronics,Headphones,2,2500,5000,620
+1100,2025-04-25,Apr,North,Delhi,Neha,Furniture,Study Desk,3,9000,27000,5989
+1103,2025-04-27,Apr,West,Pune,Sneha,Stationery,Pen Box,16,200,3200,737
+1127,2025-04-29,Apr,North,Jaipur,Amit,Electronics,Laptop,4,55000,220000,60329
+1128,2025-04-29,Apr,West,Mumbai,Rohan,Furniture,Office Chair,1,6500,6500,592
+1017,2025-04-30,Apr,North,Jaipur,Amit,Furniture,Study Desk,1,9000,9000,1008
+1173,2025-05-01,May,South,Chennai,Divya,Electronics,Headphones,3,2500,7500,1592
+1272,2025-05-02,May,North,Jaipur,Neha,Furniture,Office Chair,1,6500,6500,1710
+1295,2025-05-02,May,North,Jaipur,Amit,Furniture,Study Desk,2,9000,18000,1917
+1285,2025-05-03,May,West,Pune,Sneha,Electronics,Smartwatch,2,8000,16000,1439
+1101,2025-05-05,May,West,Pune,Rohan,Electronics,Headphones,3,2500,7500,691
+1238,2025-05-05,May,West,Pune,Rohan,Furniture,Bookshelf,2,4500,9000,2165
+1069,2025-05-06,May,West,Mumbai,Rohan,Furniture,Office Chair,5,6500,32500,9020
+1245,2025-05-07,May,West,Mumbai,Sneha,Stationery,Notebook Pack,30,350,10500,1882
+1206,2025-05-10,May,East,Patna,Riya,Electronics,Laptop,1,55000,55000,9465
+1059,2025-05-11,May,West,Pune,Rohan,Electronics,Smartwatch,4,8000,32000,8689
+1181,2025-05-12,May,East,Kolkata,Riya,Furniture,Bookshelf,5,4500,22500,4157
+1194,2025-05-13,May,North,Delhi,Amit,Electronics,Headphones,2,2500,5000,1482
+1251,2025-05-13,May,East,Patna,Sourav,Electronics,Laptop,2,55000,110000,11031
+1125,2025-05-14,May,South,Bengaluru,Karthik,Electronics,Laptop,2,55000,110000,12510
+1268,2025-05-17,May,West,Mumbai,Rohan,Electronics,Laptop,3,55000,165000,33927
+1053,2025-05-18,May,South,Chennai,Karthik,Electronics,Laptop,3,55000,165000,15029
+1055,2025-05-19,May,East,Kolkata,Riya,Electronics,Laptop,1,55000,55000,13270
+1092,2025-05-19,May,East,Kolkata,Riya,Furniture,Bookshelf,3,4500,13500,1454
+1164,2025-05-19,May,West,Mumbai,Rohan,Electronics,Smartwatch,5,8000,40000,11056
+1040,2025-05-22,May,North,Delhi,Neha,Stationery,Notebook Pack,29,350,10150,2808
+1063,2025-05-23,May,South,Chennai,Karthik,Electronics,Headphones,1,2500,2500,279
+1186,2025-05-26,May,South,Chennai,Divya,Electronics,Laptop,1,55000,55000,10333
+1271,2025-05-27,May,North,Jaipur,Amit,Furniture,Study Desk,3,9000,27000,8089
+1009,2025-05-28,May,North,Delhi,Neha,Electronics,Headphones,2,2500,5000,1427
+1072,2025-05-28,May,North,Delhi,Amit,Stationery,Notebook Pack,15,350,5250,713
+1182,2025-05-28,May,North,Jaipur,Amit,Furniture,Bookshelf,1,4500,4500,703
+1225,2025-05-29,May,East,Patna,Riya,Furniture,Study Desk,5,9000,45000,13344
+1036,2025-05-30,May,South,Bengaluru,Divya,Stationery,Pen Box,9,200,1800,168
+1210,2025-05-31,May,South,Bengaluru,Divya,Electronics,Headphones,4,2500,10000,2312
+1273,2025-05-31,May,South,Chennai,Divya,Stationery,Pen Box,21,200,4200,465
+1220,2025-06-01,Jun,West,Mumbai,Sneha,Furniture,Bookshelf,1,4500,4500,539
+1269,2025-06-01,Jun,East,Kolkata,Riya,Furniture,Office Chair,3,6500,19500,3517
+1227,2025-06-03,Jun,South,Chennai,Karthik,Furniture,Bookshelf,5,4500,22500,6184
+1195,2025-06-04,Jun,East,Patna,Riya,Electronics,Laptop,1,55000,55000,7798
+1212,2025-06-04,Jun,East,Patna,Riya,Furniture,Bookshelf,1,4500,4500,1013
+1119,2025-06-05,Jun,South,Chennai,Divya,Furniture,Study Desk,3,9000,27000,6816
+1175,2025-06-07,Jun,South,Bengaluru,Karthik,Stationery,Notebook Pack,9,350,3150,275
+1062,2025-06-08,Jun,South,Bengaluru,Karthik,Electronics,Headphones,4,2500,10000,985
+1024,2025-06-09,Jun,North,Delhi,Amit,Stationery,Pen Box,28,200,5600,774
+1080,2025-06-11,Jun,North,Jaipur,Amit,Furniture,Study Desk,4,9000,36000,3831
+1254,2025-06-11,Jun,North,Jaipur,Neha,Stationery,Planner,5,600,3000,302
+1001,2025-06-15,Jun,South,Bengaluru,Karthik,Electronics,Smartwatch,1,8000,8000,1284
+1191,2025-06-15,Jun,South,Bengaluru,Divya,Stationery,Pen Box,23,200,4600,602
+1292,2025-06-16,Jun,West,Pune,Rohan,Electronics,Laptop,4,55000,220000,64533
+1192,2025-06-21,Jun,West,Pune,Rohan,Furniture,Study Desk,5,9000,45000,5130
+1223,2025-06-23,Jun,North,Jaipur,Neha,Furniture,Bookshelf,5,4500,22500,5614
+1023,2025-06-27,Jun,East,Patna,Sourav,Electronics,Headphones,4,2500,10000,1857
+1152,2025-06-29,Jun,East,Kolkata,Riya,Stationery,Pen Box,19,200,3800,424
+1291,2025-06-30,Jun,South,Bengaluru,Karthik,Furniture,Office Chair,5,6500,32500,3941
+1037,2025-07-01,Jul,West,Mumbai,Rohan,Stationery,Notebook Pack,21,350,7350,1414
+1281,2025-07-02,Jul,South,Bengaluru,Divya,Stationery,Notebook Pack,14,350,4900,1333
+1016,2025-07-03,Jul,West,Pune,Rohan,Electronics,Laptop,2,55000,110000,14413
+1221,2025-07-04,Jul,North,Delhi,Amit,Stationery,Planner,15,600,9000,2321
+1213,2025-07-05,Jul,South,Bengaluru,Divya,Electronics,Laptop,5,55000,275000,76801
+1022,2025-07-06,Jul,North,Delhi,Amit,Stationery,Pen Box,9,200,1800,395
+1138,2025-07-06,Jul,West,Pune,Rohan,Electronics,Laptop,5,55000,275000,30621
+1160,2025-07-06,Jul,North,Delhi,Neha,Electronics,Smartwatch,1,8000,8000,679
+1047,2025-07-07,Jul,North,Jaipur,Neha,Furniture,Bookshelf,1,4500,4500,741
+1299,2025-07-07,Jul,West,Mumbai,Sneha,Furniture,Study Desk,1,9000,9000,1200
+1146,2025-07-08,Jul,West,Mumbai,Rohan,Electronics,Laptop,5,55000,275000,81661
+1157,2025-07-08,Jul,South,Bengaluru,Divya,Electronics,Headphones,2,2500,5000,594
+1006,2025-07-10,Jul,North,Delhi,Amit,Stationery,Notebook Pack,20,350,7000,1608
+1084,2025-07-11,Jul,West,Pune,Sneha,Stationery,Planner,11,600,6600,1573
+1155,2025-07-12,Jul,South,Bengaluru,Karthik,Stationery,Notebook Pack,25,350,8750,2352
+1174,2025-07-14,Jul,West,Mumbai,Rohan,Electronics,Headphones,2,2500,5000,1027
+1118,2025-07-17,Jul,East,Patna,Riya,Electronics,Headphones,2,2500,5000,410
+1196,2025-07-18,Jul,West,Pune,Rohan,Furniture,Study Desk,2,9000,18000,3422
+1139,2025-07-23,Jul,North,Jaipur,Amit,Electronics,Headphones,3,2500,7500,867
+1020,2025-07-25,Jul,North,Delhi,Amit,Electronics,Headphones,2,2500,5000,521
+1216,2025-07-26,Jul,South,Chennai,Divya,Electronics,Headphones,2,2500,5000,984
+1234,2025-07-27,Jul,West,Pune,Rohan,Stationery,Pen Box,24,200,4800,1009
+1114,2025-07-30,Jul,South,Bengaluru,Karthik,Furniture,Office Chair,4,6500,26000,2438
+1136,2025-08-01,Aug,West,Pune,Sneha,Stationery,Notebook Pack,17,350,5950,1429
+1010,2025-08-04,Aug,North,Delhi,Neha,Furniture,Bookshelf,3,4500,13500,2845
+1207,2025-08-04,Aug,East,Patna,Sourav,Electronics,Headphones,4,2500,10000,2868
+1201,2025-08-05,Aug,West,Mumbai,Rohan,Stationery,Pen Box,21,200,4200,960
+1007,2025-08-07,Aug,East,Patna,Riya,Furniture,Study Desk,2,9000,18000,4586
+1211,2025-08-07,Aug,South,Bengaluru,Karthik,Stationery,Pen Box,16,200,3200,428
+1233,2025-08-09,Aug,North,Jaipur,Amit,Electronics,Headphones,5,2500,12500,2913
+1094,2025-08-10,Aug,East,Kolkata,Sourav,Electronics,Headphones,4,2500,10000,2930
+1217,2025-08-13,Aug,North,Delhi,Neha,Furniture,Office Chair,2,6500,13000,2393
+1038,2025-08-14,Aug,South,Chennai,Karthik,Electronics,Laptop,4,55000,220000,47564
+1043,2025-08-15,Aug,East,Kolkata,Sourav,Furniture,Office Chair,2,6500,13000,2955
+1061,2025-08-17,Aug,North,Jaipur,Neha,Furniture,Bookshelf,3,4500,13500,1806
+1089,2025-08-20,Aug,East,Patna,Riya,Electronics,Smartwatch,2,8000,16000,2139
+1156,2025-08-20,Aug,North,Jaipur,Neha,Stationery,Pen Box,13,200,2600,423
+1170,2025-08-20,Aug,South,Chennai,Karthik,Furniture,Office Chair,1,6500,6500,696
+1266,2025-08-20,Aug,East,Patna,Sourav,Furniture,Office Chair,3,6500,19500,2172
+1293,2025-08-21,Aug,North,Delhi,Amit,Stationery,Planner,13,600,7800,2199
+1076,2025-08-23,Aug,North,Jaipur,Neha,Furniture,Office Chair,2,6500,13000,1253
+1250,2025-08-24,Aug,North,Jaipur,Amit,Electronics,Headphones,5,2500,12500,2433
+1013,2025-08-25,Aug,East,Kolkata,Sourav,Furniture,Office Chair,2,6500,13000,3237
+1075,2025-08-27,Aug,West,Pune,Rohan,Furniture,Office Chair,4,6500,26000,2180
+1147,2025-08-27,Aug,South,Bengaluru,Divya,Electronics,Headphones,4,2500,10000,1036
+1030,2025-08-29,Aug,South,Bengaluru,Karthik,Furniture,Bookshelf,5,4500,22500,5960
+1204,2025-09-01,Sep,North,Jaipur,Neha,Furniture,Bookshelf,4,4500,18000,2272
+1229,2025-09-01,Sep,North,Jaipur,Amit,Stationery,Planner,27,600,16200,3752
+1042,2025-09-02,Sep,South,Bengaluru,Karthik,Furniture,Office Chair,4,6500,26000,2776
+1169,2025-09-02,Sep,North,Jaipur,Neha,Stationery,Pen Box,7,200,1400,340
+1243,2025-09-02,Sep,West,Mumbai,Sneha,Stationery,Pen Box,14,200,2800,396
+1279,2025-09-02,Sep,South,Bengaluru,Karthik,Electronics,Smartwatch,3,8000,24000,2114
+1031,2025-09-03,Sep,East,Kolkata,Sourav,Furniture,Bookshelf,2,4500,9000,1667
+1270,2025-09-05,Sep,North,Delhi,Amit,Stationery,Planner,11,600,6600,1341
+1095,2025-09-08,Sep,North,Delhi,Neha,Stationery,Pen Box,19,200,3800,512
+1079,2025-09-09,Sep,West,Mumbai,Sneha,Stationery,Notebook Pack,18,350,6300,981
+1028,2025-09-10,Sep,East,Kolkata,Sourav,Furniture,Study Desk,3,9000,27000,3310
+1253,2025-09-10,Sep,East,Kolkata,Riya,Stationery,Pen Box,30,200,6000,588
+1106,2025-09-11,Sep,South,Chennai,Divya,Furniture,Bookshelf,1,4500,4500,1299
+1282,2025-09-11,Sep,West,Pune,Rohan,Electronics,Laptop,1,55000,55000,7107
+1093,2025-09-15,Sep,South,Chennai,Divya,Electronics,Headphones,4,2500,10000,2221
+1153,2025-09-15,Sep,West,Pune,Sneha,Stationery,Planner,12,600,7200,1081
+1226,2025-09-17,Sep,East,Kolkata,Riya,Electronics,Headphones,2,2500,5000,749
+1297,2025-09-19,Sep,South,Bengaluru,Divya,Stationery,Pen Box,13,200,2600,347
+1046,2025-09-21,Sep,West,Mumbai,Sneha,Electronics,Headphones,3,2500,7500,752
+1048,2025-09-22,Sep,East,Kolkata,Sourav,Electronics,Laptop,1,55000,55000,7613
+1172,2025-09-25,Sep,East,Patna,Sourav,Electronics,Smartwatch,1,8000,8000,939
+1067,2025-09-26,Sep,North,Delhi,Amit,Electronics,Laptop,2,55000,110000,24218
+1184,2025-09-26,Sep,South,Bengaluru,Karthik,Electronics,Headphones,4,2500,10000,1011
+1208,2025-09-27,Sep,South,Bengaluru,Divya,Electronics,Laptop,2,55000,110000,31292
+1065,2025-09-28,Sep,South,Bengaluru,Divya,Stationery,Pen Box,9,200,1800,257
+1018,2025-10-01,Oct,East,Patna,Sourav,Stationery,Planner,24,600,14400,3227
+1178,2025-10-01,Oct,North,Jaipur,Amit,Electronics,Laptop,2,55000,110000,11510
+1050,2025-10-02,Oct,West,Mumbai,Rohan,Furniture,Office Chair,2,6500,13000,2256
+1057,2025-10-07,Oct,West,Mumbai,Rohan,Electronics,Headphones,2,2500,5000,1316
+1189,2025-10-07,Oct,South,Bengaluru,Karthik,Furniture,Office Chair,5,6500,32500,6848
+1228,2025-10-07,Oct,North,Jaipur,Neha,Electronics,Laptop,1,55000,55000,6698
+1015,2025-10-09,Oct,East,Kolkata,Riya,Stationery,Pen Box,27,200,5400,925
+1086,2025-10-09,Oct,South,Chennai,Divya,Furniture,Study Desk,3,9000,27000,3929
+1003,2025-10-10,Oct,West,Pune,Rohan,Electronics,Smartwatch,5,8000,40000,11540
+1056,2025-10-10,Oct,South,Bengaluru,Karthik,Furniture,Office Chair,4,6500,26000,5835
+1167,2025-10-10,Oct,South,Chennai,Divya,Electronics,Smartwatch,5,8000,40000,8856
+1218,2025-10-13,Oct,North,Jaipur,Neha,Electronics,Smartwatch,4,8000,32000,4296
+1290,2025-10-16,Oct,East,Patna,Sourav,Furniture,Bookshelf,2,4500,9000,2617
+1275,2025-10-20,Oct,South,Chennai,Karthik,Stationery,Notebook Pack,27,350,9450,1121
+1004,2025-10-23,Oct,West,Pune,Rohan,Electronics,Smartwatch,2,8000,16000,2299
+1011,2025-10-24,Oct,West,Pune,Rohan,Furniture,Study Desk,1,9000,9000,840
+1126,2025-10-24,Oct,South,Bengaluru,Karthik,Furniture,Study Desk,2,9000,18000,3449
+1162,2025-10-26,Oct,East,Kolkata,Sourav,Furniture,Bookshelf,4,4500,18000,2068
+1064,2025-10-28,Oct,North,Jaipur,Amit,Furniture,Study Desk,2,9000,18000,1775
+1082,2025-10-29,Oct,North,Jaipur,Neha,Furniture,Office Chair,3,6500,19500,1996
+1256,2025-10-31,Oct,South,Bengaluru,Karthik,Furniture,Office Chair,2,6500,13000,2122
+1117,2025-11-01,Nov,North,Delhi,Amit,Electronics,Headphones,4,2500,10000,2899
+1165,2025-11-01,Nov,West,Mumbai,Rohan,Electronics,Laptop,1,55000,55000,5144
+1296,2025-11-01,Nov,East,Kolkata,Riya,Stationery,Planner,9,600,5400,955
+1120,2025-11-02,Nov,North,Delhi,Neha,Electronics,Laptop,4,55000,220000,20733
+1021,2025-11-04,Nov,North,Delhi,Amit,Stationery,Notebook Pack,22,350,7700,788
+1129,2025-11-04,Nov,South,Chennai,Divya,Stationery,Notebook Pack,19,350,6650,1414
+1276,2025-11-04,Nov,North,Delhi,Neha,Furniture,Office Chair,2,6500,13000,1432
+1029,2025-11-06,Nov,East,Patna,Riya,Furniture,Office Chair,2,6500,13000,1332
+1116,2025-11-12,Nov,North,Jaipur,Neha,Furniture,Study Desk,1,9000,9000,2149
+1066,2025-11-13,Nov,South,Chennai,Divya,Stationery,Planner,30,600,18000,3442
+1265,2025-11-13,Nov,East,Kolkata,Riya,Electronics,Headphones,1,2500,2500,546
+1244,2025-11-15,Nov,East,Kolkata,Sourav,Stationery,Pen Box,23,200,4600,802
+1294,2025-11-16,Nov,East,Kolkata,Sourav,Furniture,Office Chair,5,6500,32500,2698
+1145,2025-11-18,Nov,East,Patna,Riya,Stationery,Notebook Pack,18,350,6300,1043
+1197,2025-11-20,Nov,East,Patna,Sourav,Electronics,Headphones,5,2500,12500,3030
+1180,2025-11-27,Nov,South,Bengaluru,Divya,Furniture,Study Desk,3,9000,27000,2284
+1168,2025-11-28,Nov,West,Pune,Sneha,Electronics,Headphones,1,2500,2500,747
+1087,2025-12-01,Dec,East,Patna,Sourav,Furniture,Study Desk,5,9000,45000,10222
+1034,2025-12-02,Dec,South,Bengaluru,Divya,Electronics,Smartwatch,5,8000,40000,4353
+1235,2025-12-04,Dec,South,Bengaluru,Divya,Stationery,Notebook Pack,7,350,2450,543
+1083,2025-12-05,Dec,East,Kolkata,Sourav,Furniture,Study Desk,5,9000,45000,6724
+1130,2025-12-07,Dec,North,Delhi,Neha,Electronics,Laptop,3,55000,165000,25543
+1135,2025-12-08,Dec,East,Patna,Sourav,Furniture,Bookshelf,5,4500,22500,6174
+1277,2025-12-09,Dec,South,Bengaluru,Karthik,Electronics,Laptop,5,55000,275000,46691
+1060,2025-12-10,Dec,East,Kolkata,Riya,Electronics,Headphones,2,2500,5000,573
+1074,2025-12-11,Dec,North,Delhi,Neha,Furniture,Bookshelf,5,4500,22500,3213
+1249,2025-12-13,Dec,West,Mumbai,Rohan,Furniture,Bookshelf,1,4500,4500,1144
+1264,2025-12-13,Dec,North,Jaipur,Amit,Electronics,Laptop,2,55000,110000,10682
+1199,2025-12-14,Dec,South,Chennai,Divya,Furniture,Study Desk,3,9000,27000,5892
+1230,2025-12-15,Dec,North,Delhi,Amit,Stationery,Planner,19,600,11400,2480
+1205,2025-12-17,Dec,South,Bengaluru,Karthik,Stationery,Planner,16,600,9600,2115
+1190,2025-12-19,Dec,North,Jaipur,Neha,Stationery,Notebook Pack,19,350,6650,1501
+1246,2025-12-19,Dec,North,Jaipur,Neha,Furniture,Study Desk,2,9000,18000,3763
+1025,2025-12-21,Dec,South,Chennai,Karthik,Stationery,Pen Box,9,200,1800,417
+1073,2025-12-21,Dec,East,Kolkata,Sourav,Furniture,Office Chair,4,6500,26000,3617
+1171,2025-12-22,Dec,East,Kolkata,Riya,Stationery,Planner,26,600,15600,2745
+1185,2025-12-22,Dec,South,Bengaluru,Divya,Stationery,Pen Box,23,200,4600,1323
+1187,2025-12-23,Dec,North,Jaipur,Neha,Electronics,Headphones,4,2500,10000,2762
+1008,2025-12-24,Dec,South,Chennai,Divya,Stationery,Pen Box,15,200,3000,721
+1284,2025-12-24,Dec,South,Bengaluru,Karthik,Stationery,Planner,23,600,13800,2513
+1097,2025-12-25,Dec,West,Pune,Rohan,Electronics,Laptop,2,55000,110000,22579
+1252,2025-12-25,Dec,East,Patna,Riya,Furniture,Bookshelf,2,4500,9000,1208
+1012,2025-12-26,Dec,East,Patna,Riya,Stationery,Pen Box,26,200,5200,813
+1280,2025-12-26,Dec,East,Kolkata,Riya,Stationery,Pen Box,21,200,4200,402
+1183,2025-12-27,Dec,North,Delhi,Amit,Stationery,Pen Box,10,200,2000,352
+1058,2025-12-28,Dec,South,Bengaluru,Divya,Electronics,Laptop,1,55000,55000,5256
+1108,2025-12-30,Dec,North,Delhi,Neha,Furniture,Bookshelf,3,4500,13500,3256
+1142,2025-12-31,Dec,South,Chennai,Divya,Stationery,Notebook Pack,20,350,7000,842
